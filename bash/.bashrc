@@ -140,6 +140,17 @@ export NVM_DIR="$HOME/.nvm"
 alias wvdi='mstsc.exe /w:2500 /h:1350 &'
 alias tvdi='mstsc.exe /w:3390 /h:1350 &'
 
+
+# argocd-agentctl
+alias argocd-agentctl='argocd-agentctl-linux-amd64'
+
+# set az subscription
+alias azhosting='az account set --subscription 7ec1b79e-457c-4560-92e2-b458e6220dea'
+alias azbeedr='az account set --subscription b46e95f5-a028-4509-bf55-e379bf368803'
+alias azsoftware='az account set --subscription dff45e18-79ba-4bdf-8d25-ce5b24a48482'
+
+
+
 # git status
 
 source /etc/bash_completion.d/git-prompt
